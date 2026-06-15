@@ -14,6 +14,7 @@ export default {
 	components: {
 		Description: () => import('../Description.vue'),
 		DeprecationNotice: () => import('../DeprecationNotice.vue'),
+		ExperimentalNotice: () => import('../ExperimentalNotice.vue'),
 		LinkList: () => import('../LinkList.vue'),
 		StacAsset: () => import('../internal/StacAsset.vue'),
 		StacFields: () => import('../internal/StacFields.vue')

@@ -40,6 +40,7 @@
 				</ol>
 			</div>
 			<DeprecationNotice v-if="stac.deprecated" entity="collection" />
+			<ExperimentalNotice v-if="stac.experimental" entity="collection" />
 			<FederationNotice v-if="supportedBy" :backends="supportedBy" :federation="federation" entity="collection" />
 			<FederationMissingNotice v-if="affectedByMissing" :missing="missing" :federation="federation" />
 		</section>
