@@ -1034,6 +1034,12 @@ export default {
             edge.parameter1.eraseEdge(edge);
             edge.parameter2.eraseEdge(edge);
             this.$delete(this.edges, this.edges.indexOf(edge));
+
+            // addEdge() unsets the result node if an edge starts there, so set it again if no other node took over
+            let source = edge.parameter1.$parent;
+            if (source.type === 'process' && !source.hasOutputEdges() && !this.processBlocks.find(b => b.result)) {
+                this.$set(this.getBlockById(source.id), 'result', true);
+            }
         },
             
         /**
