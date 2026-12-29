@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `Collection`: add support for `experimental` flag
 
+### Fixed
+
+- `ModelBuilder`: Deleting an edge restores the result node if the edge has unset it
+- `ModelBuilder`: Deleting an edge doesn't add `undefined` entries to objects such as child processes any longer
+
 ## [2.23.4] - 2026-04-16
 
 ### Fixed

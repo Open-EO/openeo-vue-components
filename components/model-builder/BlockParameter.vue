@@ -358,7 +358,7 @@ export default {
                         delete value[key];
                     }
                     else {
-                        value[i] = this.removeRefFromValueDeep(value[key], ref);
+                        value[key] = this.removeRefFromValueDeep(value[key], ref);
                     }
                 }
             }
